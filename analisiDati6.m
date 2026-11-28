@@ -1,0 +1,40 @@
+R_c = 9.87e3; %Ohm
+R_e = 683;
+V_cc = 15;
+R_2 = 20e3;
+f_3db_in = 100;
+f_3db_out = 180e3;
+G_nom = R_c / R_e;
+V_pp = 0.250;
+
+V_E = V_cc/ (2*G_nom);
+V_B = V_E + 0.6;
+R_1 = R_2 * (V_cc/V_B - 1);
+C_in = 1/(2*pi*R_2*f_3db_in);
+C_out = 1/(2*pi*R_c*f_3db_out);
+
+%% serie temporali clipping + non
+
+% no clipping
+    [t, V1, V2] = get_rigol_csv('carico_in');
+    figure;
+    plot(t, V1); hold on;
+    plot(t, V2);
+
+%% bode
+f = [30,100,600,1e3,7e3,12e3,20e3,55e3,80e3,100e3,115e3,140e3,155e3,180e3,200e3,220e3,250e3,300e3,500e3,1000e3,10,60]';
+
+
+
+
+A_clipping = [2,3,4,5]; %Vpp`%1e3 Hz
+%% bypass totale
+
+f_bytot_clip = [30,40,50,70,100,500,10e3,60e3,100e3,150e3,200e3,300e3,400e3,500e3,3e6]';
+f_bytot = [20,50,80,100,200,500,1e3,5e3,50e3,70e3,100e3,130e3,200e3,250e3,320e3,450e3,800e3,1.7e6,3e6];
+
+%% carico
+
+f = 1e3;
+V_pp = 0.250;
+R_carico = 8.18e3;
