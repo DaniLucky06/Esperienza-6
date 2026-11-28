@@ -1,0 +1,54 @@
+DSO VERTICAL SYSTEM 
+CHANNEL 1 
+Scale(V/div): 1.000000e-01 
+Coupling: DC 
+Impedance(Ohm): 1M 
+Probe Ratio: 1X 
+CHANNEL 2 
+Scale(V/div): 5.000000e-02 
+Coupling: DC 
+Impedance(Ohm): 1M 
+Probe Ratio: 1X 
+
+DSO HORIZONTAL SYSTEM 
+Time Scale(s/div): 1.000000e-07 
+Time Offset(s): 0.000000e+00 
+
+DSO ACQUIRE SYSTEM 
+Acquire Type: AVER 
+Averages: 128 
+Sampling Rate(Sa/s): 1.00000e+09 
+
+DSO TRIGGER SYSTEM 
+Sweep: AUTO 
+Type: EDGE 
+Source: EXT 
+Level(V): 1.200000e-01 
+
+DSO MEASUREMENTS 
+(there is no SCPI query for the items shown on screen, so these are the items that were selected, read at scan time) 
+CHAN1 
+Vpp: 5.000000e-01 V
+Vmax: 2.520000e-01 V
+Vmin: -2.480000e-01 V
+Vamp: 4.760000e-01 V
+Vrms: 1.803604e-01 V
+Frequency: n/a 
+CHAN2 
+Vpp: 2.560000e-01 V
+Vmax: 1.300000e-01 V
+Vmin: -1.260000e-01 V
+Vamp: 2.530000e-01 V
+Vrms: 8.687299e-02 V
+Frequency: 1.000000e+06 Hz
+CHAN1-CHAN2 
+Rise phase: 9.720000e+01 deg
+Fall phase: 9.684000e+01 deg
+
+ACQUISIZIONE 
+Data: 2026-11-25 16:11:10 
+Dati: f_20.csv 
+Canali letti: CH1+CH2 
+Punti: 1400 
+Passo temporale(s): 9.999999e-10 
+Primo campione(s): -7.000001e-07 
